@@ -2,7 +2,7 @@
 
 Instant **Google Drive & Link Search + Drive Storage Analytics** powered by a private Google Sheet — find any project, Figma link, PDF, size, or shortform in under 1 second, plus see which folders fill up your **My Drive quota**.
 
-> **[Try the Live Interactive Demo](./index.html)** *(Enable GitHub Pages on your fork — test instant search, shortform matching, Ask AI, and the Storage Breakdown view!)*
+> **[Try the Live Interactive Demo]((https://pankajkukreti.github.io/SheetToSearch/))** *(Enable GitHub Pages on your fork — test instant search, shortform matching, Ask AI, and the Storage Breakdown view!)*
 >
 > Looking for a 3-column financial/expense/habit dashboard? Check out our companion project: **SheetToDashboard**.
 
