@@ -1,0 +1,25 @@
+type,find,value,notes
+shortform,lp,landing page,Shortform expansion for search
+shortform,bg,background,
+shortform,qr,qr code,
+shortform,dr,doctor,
+shortform,fb,facebook,
+shortform,ig,instagram,
+shortform,yt,youtube,
+shortform,vc,visiting card business card,
+shortform,fin,final,
+shortform,cs,case study,
+shortform,ad,ads adaptations,
+shortform,ads,ads adaptations,
+shortform,baner,banner,Common typo helper
+shortform,thumnail,thumbnail,Common typo helper
+shortform,mockp,mockup,Common typo helper
+group,Northwind,Northwind Coffee,Merge subfolders under one client
+group,BlueSky,BlueSky Dental,
+size,1080x1080,Instagram post (square),Dimension label
+size,1080x1350,Instagram post (portrait),Dimension label
+size,1080x1920,Story / Reel,Dimension label
+size,1920x1080,YouTube / landscape video,Dimension label
+size,1200x628,Facebook / link ad,Dimension label
+tag,Northwind Coffee,coffee packaging retail,Auto-tag folder items
+tag,BlueSky Dental,healthcare dental clinic,Auto-tag folder items
